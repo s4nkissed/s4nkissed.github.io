@@ -2011,7 +2011,7 @@ window.ITEMS = [
  {
   "id": "own_two_faces",
   "cat": "own",
-  "title": "Two faces",
+  "title": "Character Concept",
   "kind": "личное, 3D-арт",
   "final": "files/My_stuff/Two_faces.jpg",
   "poster": "media/own_two_faces.jpg",
