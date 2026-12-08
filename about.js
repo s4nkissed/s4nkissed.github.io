@@ -43,7 +43,7 @@ window.ABOUT = {
   ],
   education: ['Пермский национальный исследовательский политехнический университет', '2024 · аэрокосмический факультет, инженер-конструктор (авиационные двигатели и энергетические установки)'],
   langs: [['Русский', 'родной'], ['Английский', 'B1']],
-  cv: 'files/CV/CV_Maltsev_Motion_AI_RU.pdf',
+  cv: 'files/CV/CV_Maltsev_Motion_RU.pdf',
 };
 
 window.openAbout = function (part) {
