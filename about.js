@@ -11,7 +11,7 @@ window.ABOUT = {
     ['Email', 'maltsev.vladk0@gmail.com', 'mailto:maltsev.vladk0@gmail.com'],
   ],
   lead: 'Моушн-дизайнер с опытом в 3D и анимации с 2021 года. Делаю performance-креативы, 3D- и моушн-анимацию: от идеи до финального рендера во всех нужных форматах. AI-видео собираю как продакшн: листы персонажей, блокаут камеры в Blender, анимация в Kling и Seedance, озвучка и сборка в After Effects.',
-  numbers: [['5+', 'лет в 3D и моушне'], ['10+', 'языков локализации'], ['5', 'форматов адаптации']],
+  numbers: [['5+', 'лет в 3D и моушне']],
   stats: [['After Effects', 9], ['Blender', 8], ['AI-видео', 9], ['Скрипты', 6]],
   kit: [
     ['Motion & 3D', ['After Effects', 'Blender', 'Photoshop', 'Illustrator', 'трекинг', 'кеинг', 'VFX', '3D-моделинг', 'скульптинг']],
@@ -61,7 +61,7 @@ window.openAbout = function (part) {
   $('#sBody').className = 'tool about-body';
   $('#sBody').innerHTML = `
     <p class="lead">${A.lead}</p>
-    <div class="tstats" style="grid-template-columns:repeat(3,1fr)">${A.numbers.map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>
+    <div class="tstats" style="grid-template-columns:repeat(${A.numbers.length},minmax(0,200px))">${A.numbers.map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>
     <h3>Характеристики</h3>
     <ul class="bars">${A.stats.map(([n, v]) => `<li><span>${n}</span><i style="--v:${v}"></i><b>${v}</b></li>`).join('')}</ul>
     <h3>Инвентарь</h3>
