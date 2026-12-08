@@ -584,7 +584,7 @@ addEventListener('keydown', e=>{ if(e.key==='Escape'){ if($('#sheetWrap').classL
 function openInstaller(){ openTool('installer'); }
 
 function say(t){ $('#bubble').textContent = t; requestAnimationFrame(tearAll); }
-const PURR = ['Мрр. Я Санни, меня поцеловало солнце. Тыкай в портфолио.', 'Глаза следят за тобой. Через очки.', 'Шмот на мне — это навыки. Наведи на слот внизу.', 'Золотой камень — ролик с полным пайплайном: от листа персонажа до AE.', 'Синий камень — моушн для Findmykids, руками в After Effects.', 'Видишь след помады? Это s4nkissed. Sun-kissed, понял?'];
+const PURR = ['Мрр. Я Санни, смотри портфолио!', 'Глаза следят за тобой. Через очки.', 'Шмотки на мне — это навыки. Наведи на слот внизу.', 'Жёлтый кружок в углу работы — ролик с полным пайплайном: от листа персонажа до AE.', 'Синий кружок в углу работы — моушн для Findmykids, руками в After Effects.'];
 let purr = 0;
 $('#catMount').addEventListener('click', ()=>{ Cat.hop(); say(PURR[purr++ % PURR.length]); });
 /* «Обо мне»: клик или Enter по панелям персонажа */
