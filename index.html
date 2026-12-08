@@ -156,12 +156,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .item .gem{position:absolute;top:3px;right:3px;width:16px;height:16px;border:2.5px solid var(--ink);border-radius:50%;background:var(--kiss)}
 .item.legend .gem{background:var(--sun)}
 /* ---- скролл портфолио: пунктир-перфорация и бегунок-плашка ---- */
-.grid::-webkit-scrollbar{width:16px}
-.grid::-webkit-scrollbar-button{display:none;height:0}
-.grid::-webkit-scrollbar-track{background:repeating-linear-gradient(to bottom,var(--track,var(--ink)) 0 6px,transparent 6px 12px) center/2.5px 100% no-repeat}
-.grid::-webkit-scrollbar-thumb{background:var(--thumb,var(--sun));border:2.5px solid var(--ink);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);min-height:40px}
-.grid::-webkit-scrollbar-thumb:hover{background:var(--kiss)}
-@supports not selector(::-webkit-scrollbar){.grid{scrollbar-color:var(--ink) transparent;scrollbar-width:thin}}
+.grid::-webkit-scrollbar,#sBody::-webkit-scrollbar{width:16px}
+.grid::-webkit-scrollbar-button,#sBody::-webkit-scrollbar-button{display:none;height:0}
+.grid::-webkit-scrollbar-track,#sBody::-webkit-scrollbar-track{background:repeating-linear-gradient(to bottom,var(--track,var(--ink)) 0 6px,transparent 6px 12px) center/2.5px 100% no-repeat}
+.grid::-webkit-scrollbar-thumb,#sBody::-webkit-scrollbar-thumb{background:var(--thumb,var(--sun));border:2.5px solid var(--ink);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);min-height:40px}
+.grid::-webkit-scrollbar-thumb:hover,#sBody::-webkit-scrollbar-thumb:hover{background:var(--kiss)}
+@supports not selector(::-webkit-scrollbar){.grid,#sBody{scrollbar-color:var(--ink) transparent;scrollbar-width:thin}}
 /* ---- портфолио: папка-скоросшиватель с полароидами ---- */
 .bag .panel{background:
   url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.02 .6' numOctaves='2'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .18 0'/></filter><rect width='200' height='200' filter='url(%23f)'/></svg>"),#c7a675}
@@ -253,6 +253,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .prompt{margin-top:10px;font-size:13px;line-height:1.4;max-height:120px;overflow:auto;background:#f1eee7;border:2.5px solid var(--ink);padding:8px 12px;display:none}
 .prompt.on{display:block}
 .empty{color:var(--ink-soft);font-style:italic}
+#sBody{flex:1;min-height:0;overflow:auto;padding-right:10px}   /* лист работы листается целиком: пайплайн, кадры, промпт */
 #sBody.tool{flex:1;min-height:0;overflow:auto;padding-right:10px}
 #sBody.tool .lead{font-size:17px;line-height:1.4;margin:0 0 14px}
 #sBody.tool .quests{font-size:15px;line-height:1.4;margin-bottom:16px}
